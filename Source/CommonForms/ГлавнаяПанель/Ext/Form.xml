@@ -1,0 +1,419 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:pal="http://v8.1c.ru/8.1/data/ui/colors/palette" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.21">
+	<AutoCommandBar name="ФормаКоманднаяПанель" id="-1">
+		<ChildItems>
+			<Button name="Обновить" id="17">
+				<Type>CommandBarButton</Type>
+				<CommandName>Form.Command.Обновить</CommandName>
+				<Shape>Oval</Shape>
+				<ExtendedTooltip name="ОбновитьРасширеннаяПодсказка" id="18"/>
+			</Button>
+			<Button name="ОткрытьКонтрагентов" id="19">
+				<Type>CommandBarButton</Type>
+				<CommandName>Form.Command.ОткрытьКонтрагентов</CommandName>
+				<Shape>Oval</Shape>
+				<ExtendedTooltip name="ОткрытьКонтрагентовРасширеннаяПодсказка" id="20"/>
+			</Button>
+			<Button name="ОткрытьНоменклатуру" id="21">
+				<Type>CommandBarButton</Type>
+				<CommandName>Form.Command.ОткрытьНоменклатуру</CommandName>
+				<Shape>Oval</Shape>
+				<ExtendedTooltip name="ОткрытьНоменклатуруРасширеннаяПодсказка" id="22"/>
+			</Button>
+			<Button name="ОткрытьОтгрузку" id="23">
+				<Type>CommandBarButton</Type>
+				<CommandName>Form.Command.ОткрытьОтгрузку</CommandName>
+				<Shape>Oval</Shape>
+				<ExtendedTooltip name="ОткрытьОтгрузкуРасширеннаяПодсказка" id="24"/>
+			</Button>
+			<Button name="ОткрытьРеализацию" id="25">
+				<Type>CommandBarButton</Type>
+				<CommandName>Form.Command.ОткрытьРеализацию</CommandName>
+				<Shape>Oval</Shape>
+				<ExtendedTooltip name="ОткрытьРеализациюРасширеннаяПодсказка" id="26"/>
+			</Button>
+			<Button name="ОткрытьСборку" id="27">
+				<Type>CommandBarButton</Type>
+				<CommandName>Form.Command.ОткрытьСборку</CommandName>
+				<Shape>Oval</Shape>
+				<ExtendedTooltip name="ОткрытьСборкуРасширеннаяПодсказка" id="28"/>
+			</Button>
+		</ChildItems>
+	</AutoCommandBar>
+	<Events>
+		<Event name="OnCreateAtServer">ПриСозданииНаСервере</Event>
+	</Events>
+	<ChildItems>
+		<Pages name="Группа5" id="106">
+			<ExtendedTooltip name="Группа5РасширеннаяПодсказка" id="107"/>
+			<ChildItems>
+				<Page name="ДиаграммаЗаполненностиСкладов" id="108">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Диаграмма заполненности складов</v8:content>
+						</v8:item>
+					</Title>
+					<ToolTip>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Диаграмма заполненности складов</v8:content>
+						</v8:item>
+					</ToolTip>
+					<ExtendedTooltip name="ДиаграммаЗаполненностиСкладовРасширеннаяПодсказка" id="109"/>
+					<ChildItems>
+						<ChartField name="Диаграмма" id="110">
+							<DataPath>Диаграмма</DataPath>
+							<TitleLocation>None</TitleLocation>
+							<ContextMenu name="ДиаграммаКонтекстноеМеню" id="111"/>
+							<ExtendedTooltip name="ДиаграммаРасширеннаяПодсказка" id="112"/>
+						</ChartField>
+					</ChildItems>
+				</Page>
+				<Page name="ДиаграммаНомеклатурыПоСкладам" id="114">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Диаграмма номеклатуры по складам</v8:content>
+						</v8:item>
+					</Title>
+					<ToolTip>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Диаграмма номеклатуры по складам</v8:content>
+						</v8:item>
+					</ToolTip>
+					<ExtendedTooltip name="ДиаграммаНомеклатурыПоСкладамРасширеннаяПодсказка" id="115"/>
+					<ChildItems>
+						<ChartField name="ДиаграммаНоменклатуры" id="116">
+							<DataPath>ДиаграммаНоменклатуры</DataPath>
+							<TitleLocation>None</TitleLocation>
+							<ContextMenu name="ДиаграммаНоменклатурыКонтекстноеМеню" id="117"/>
+							<ExtendedTooltip name="ДиаграммаНоменклатурыРасширеннаяПодсказка" id="118"/>
+						</ChartField>
+					</ChildItems>
+				</Page>
+			</ChildItems>
+		</Pages>
+		<UsualGroup name="Группа1" id="63">
+			<ShowTitle>false</ShowTitle>
+			<ExtendedTooltip name="Группа1РасширеннаяПодсказка" id="64"/>
+			<ChildItems>
+				<UsualGroup name="Группа2" id="69">
+					<HorizontalStretch>true</HorizontalStretch>
+					<VerticalStretch>false</VerticalStretch>
+					<ShowTitle>false</ShowTitle>
+					<ExtendedTooltip name="Группа2РасширеннаяПодсказка" id="70"/>
+					<ChildItems>
+						<LabelField name="ЗаказовКСборке" id="9">
+							<DataPath>ЗаказовКСборке</DataPath>
+							<HorizontalStretch>true</HorizontalStretch>
+							<VerticalStretch>false</VerticalStretch>
+							<MarkNegatives>true</MarkNegatives>
+							<Border width="1">
+								<v8ui:style xsi:type="v8ui:ControlBorderType">Underline</v8ui:style>
+							</Border>
+							<ContextMenu name="ЗаказовКСборкеКонтекстноеМеню" id="10"/>
+							<ExtendedTooltip name="ЗаказовКСборкеРасширеннаяПодсказка" id="11"/>
+						</LabelField>
+						<LabelField name="ЗаказовВСборке" id="5">
+							<DataPath>ЗаказовВСборке</DataPath>
+							<Width>32</Width>
+							<HorizontalStretch>true</HorizontalStretch>
+							<VerticalStretch>false</VerticalStretch>
+							<MarkNegatives>true</MarkNegatives>
+							<Border width="1">
+								<v8ui:style xsi:type="v8ui:ControlBorderType">Underline</v8ui:style>
+							</Border>
+							<ContextMenu name="ЗаказовВСборкеКонтекстноеМеню" id="6"/>
+							<ExtendedTooltip name="ЗаказовВСборкеРасширеннаяПодсказка" id="7"/>
+						</LabelField>
+						<LabelField name="ОтгруженоСегодня" id="13">
+							<DataPath>ОтгруженоСегодня</DataPath>
+							<HorizontalStretch>true</HorizontalStretch>
+							<MarkNegatives>true</MarkNegatives>
+							<Border width="1">
+								<v8ui:style xsi:type="v8ui:ControlBorderType">Underline</v8ui:style>
+							</Border>
+							<ContextMenu name="ОтгруженоСегодняКонтекстноеМеню" id="14"/>
+							<ExtendedTooltip name="ОтгруженоСегодняРасширеннаяПодсказка" id="15"/>
+						</LabelField>
+					</ChildItems>
+				</UsualGroup>
+				<LabelField name="ВсегоЗаказов" id="1">
+					<DataPath>ВсегоЗаказов</DataPath>
+					<HorizontalStretch>true</HorizontalStretch>
+					<MarkNegatives>true</MarkNegatives>
+					<Border width="1">
+						<v8ui:style xsi:type="v8ui:ControlBorderType">Underline</v8ui:style>
+					</Border>
+					<ContextMenu name="ВсегоЗаказовКонтекстноеМеню" id="2"/>
+					<ExtendedTooltip name="ВсегоЗаказовРасширеннаяПодсказка" id="3"/>
+				</LabelField>
+			</ChildItems>
+		</UsualGroup>
+		<UsualGroup name="Группа3" id="71">
+			<ShowTitle>false</ShowTitle>
+			<ExtendedTooltip name="Группа3РасширеннаяПодсказка" id="72"/>
+			<ChildItems>
+				<UsualGroup name="Группа4" id="73">
+					<ShowTitle>false</ShowTitle>
+					<ExtendedTooltip name="Группа4РасширеннаяПодсказка" id="74"/>
+					<ChildItems>
+						<CalendarField name="Календарь" id="50">
+							<DataPath>Календарь</DataPath>
+							<TitleLocation>None</TitleLocation>
+							<AutoMaxWidth>false</AutoMaxWidth>
+							<AutoMaxHeight>false</AutoMaxHeight>
+							<HorizontalStretch>false</HorizontalStretch>
+							<VerticalStretch>false</VerticalStretch>
+							<ContextMenu name="КалендарьКонтекстноеМеню" id="51"/>
+							<ExtendedTooltip name="КалендарьРасширеннаяПодсказка" id="52"/>
+						</CalendarField>
+					</ChildItems>
+				</UsualGroup>
+				<Table name="ОстаткиНаСкладах" id="75">
+					<Representation>List</Representation>
+					<AutoInsertNewRow>true</AutoInsertNewRow>
+					<EnableStartDrag>true</EnableStartDrag>
+					<EnableDrag>true</EnableDrag>
+					<DataPath>ОстаткиНаСкладах</DataPath>
+					<ShowCommandBar>auto</ShowCommandBar>
+					<RowFilter xsi:nil="true"/>
+					<ContextMenu name="ОстаткиНаСкладахКонтекстноеМеню" id="76"/>
+					<AutoCommandBar name="ОстаткиНаСкладахКоманднаяПанель" id="77"/>
+					<ExtendedTooltip name="ОстаткиНаСкладахРасширеннаяПодсказка" id="78"/>
+					<SearchStringAddition name="ОстаткиНаСкладахСтрокаПоиска" id="79">
+						<AdditionSource>
+							<Item>ОстаткиНаСкладах</Item>
+							<Type>SearchStringRepresentation</Type>
+						</AdditionSource>
+						<ContextMenu name="ОстаткиНаСкладахСтрокаПоискаКонтекстноеМеню" id="80"/>
+						<ExtendedTooltip name="ОстаткиНаСкладахСтрокаПоискаРасширеннаяПодсказка" id="81"/>
+					</SearchStringAddition>
+					<ViewStatusAddition name="ОстаткиНаСкладахСостояниеПросмотра" id="82">
+						<AdditionSource>
+							<Item>ОстаткиНаСкладах</Item>
+							<Type>ViewStatusRepresentation</Type>
+						</AdditionSource>
+						<ContextMenu name="ОстаткиНаСкладахСостояниеПросмотраКонтекстноеМеню" id="83"/>
+						<ExtendedTooltip name="ОстаткиНаСкладахСостояниеПросмотраРасширеннаяПодсказка" id="84"/>
+					</ViewStatusAddition>
+					<SearchControlAddition name="ОстаткиНаСкладахУправлениеПоиском" id="85">
+						<AdditionSource>
+							<Item>ОстаткиНаСкладах</Item>
+							<Type>SearchControl</Type>
+						</AdditionSource>
+						<ContextMenu name="ОстаткиНаСкладахУправлениеПоискомКонтекстноеМеню" id="86"/>
+						<ExtendedTooltip name="ОстаткиНаСкладахУправлениеПоискомРасширеннаяПодсказка" id="87"/>
+					</SearchControlAddition>
+				</Table>
+			</ChildItems>
+		</UsualGroup>
+	</ChildItems>
+	<Attributes>
+		<Attribute name="ВсегоЗаказов" id="1">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Всего заказов</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:decimal</v8:Type>
+				<v8:NumberQualifiers>
+					<v8:Digits>10</v8:Digits>
+					<v8:FractionDigits>0</v8:FractionDigits>
+					<v8:AllowedSign>Any</v8:AllowedSign>
+				</v8:NumberQualifiers>
+			</Type>
+		</Attribute>
+		<Attribute name="ЗаказовКСборке" id="2">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Заказов к сборке</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:decimal</v8:Type>
+				<v8:NumberQualifiers>
+					<v8:Digits>10</v8:Digits>
+					<v8:FractionDigits>0</v8:FractionDigits>
+					<v8:AllowedSign>Any</v8:AllowedSign>
+				</v8:NumberQualifiers>
+			</Type>
+		</Attribute>
+		<Attribute name="ЗаказовВСборке" id="3">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Заказов в сборке</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:decimal</v8:Type>
+				<v8:NumberQualifiers>
+					<v8:Digits>10</v8:Digits>
+					<v8:FractionDigits>0</v8:FractionDigits>
+					<v8:AllowedSign>Any</v8:AllowedSign>
+				</v8:NumberQualifiers>
+			</Type>
+		</Attribute>
+		<Attribute name="ОтгруженоСегодня" id="4">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Отгружено сегодня</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:decimal</v8:Type>
+				<v8:NumberQualifiers>
+					<v8:Digits>10</v8:Digits>
+					<v8:FractionDigits>0</v8:FractionDigits>
+					<v8:AllowedSign>Any</v8:AllowedSign>
+				</v8:NumberQualifiers>
+			</Type>
+		</Attribute>
+		<Attribute name="Календарь" id="6">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Календарь</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:dateTime</v8:Type>
+				<v8:DateQualifiers>
+					<v8:DateFractions>Date</v8:DateFractions>
+				</v8:DateQualifiers>
+			</Type>
+		</Attribute>
+		<Attribute name="Диаграмма" id="7">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Диаграмма</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type xmlns:d5p1="http://v8.1c.ru/8.2/data/chart">d5p1:Chart</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="ОстаткиНаСкладах" id="5">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Остатки на складах</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>v8:ValueTable</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="ДиаграммаНоменклатуры" id="8">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Диаграмма номенклатуры</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type xmlns:d5p1="http://v8.1c.ru/8.2/data/chart">d5p1:Chart</v8:Type>
+			</Type>
+		</Attribute>
+	</Attributes>
+	<Commands>
+		<Command name="Обновить" id="1">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Обновить</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Обновить</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>Обновить</Action>
+		</Command>
+		<Command name="ОткрытьРеализацию" id="2">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Открыть реализацию</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Открыть реализацию</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>ОткрытьРеализацию</Action>
+		</Command>
+		<Command name="ОткрытьСборку" id="3">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Открыть сборку</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Открыть сборку</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>ОткрытьСборку</Action>
+		</Command>
+		<Command name="ОткрытьОтгрузку" id="4">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Открыть отгрузку</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Открыть отгрузку</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>ОткрытьОтгрузку</Action>
+		</Command>
+		<Command name="ОткрытьКонтрагентов" id="5">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Открыть контрагентов</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Открыть контрагентов</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>ОткрытьКонтрагентов</Action>
+		</Command>
+		<Command name="ОткрытьНоменклатуру" id="6">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Открыть номенклатуру</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Открыть номенклатуру</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>ОткрытьНоменклатуру</Action>
+		</Command>
+	</Commands>
+</Form>

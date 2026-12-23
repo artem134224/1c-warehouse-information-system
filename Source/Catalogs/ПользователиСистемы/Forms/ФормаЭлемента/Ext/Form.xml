@@ -1,0 +1,236 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:pal="http://v8.1c.ru/8.1/data/ui/colors/palette" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.21">
+	<WindowOpeningMode>LockOwner</WindowOpeningMode>
+	<UseForFoldersAndItems>Items</UseForFoldersAndItems>
+	<AutoCommandBar name="ФормаКоманднаяПанель" id="-1">
+		<ChildItems>
+			<Button name="ФормаСоздатьПользователяИБ" id="108">
+				<Type>CommandBarButton</Type>
+				<CommandName>Form.Command.СоздатьПользователяИБ</CommandName>
+				<Font ref="style:NormalTextFont" bold="true" italic="false" underline="true" strikeout="false" kind="StyleItem" scale="100"/>
+				<ExtendedTooltip name="ФормаСоздатьПользователяИБРасширеннаяПодсказка" id="109"/>
+			</Button>
+			<Button name="ФормаОтправитьДанныеДляВхода" id="65">
+				<Type>CommandBarButton</Type>
+				<CommandName>Form.Command.ОтправитьДанныеДляВхода</CommandName>
+				<Font ref="style:NormalTextFont" bold="true" italic="false" underline="true" strikeout="false" kind="StyleItem" scale="100"/>
+				<ExtendedTooltip name="ФормаОтправитьДанныеДляВходаРасширеннаяПодсказка" id="66"/>
+			</Button>
+			<Button name="УдалитьПользователяИБ" id="129">
+				<Type>CommandBarButton</Type>
+				<CommandName>Form.Command.УдалитьПользователяИБ</CommandName>
+				<Font ref="style:NormalTextFont" bold="true" italic="false" underline="true" strikeout="false" kind="StyleItem" scale="100"/>
+				<ExtendedTooltip name="УдалитьПользователяИБРасширеннаяПодсказка" id="130"/>
+			</Button>
+		</ChildItems>
+	</AutoCommandBar>
+	<Events>
+		<Event name="OnOpen">ПриОткрытии</Event>
+		<Event name="OnCreateAtServer">ПриСозданииНаСервере</Event>
+	</Events>
+	<ChildItems>
+		<InputField name="Код" id="1">
+			<DataPath>Объект.Code</DataPath>
+			<EditMode>EnterOnInput</EditMode>
+			<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+			<ContextMenu name="КодКонтекстноеМеню" id="2"/>
+			<ExtendedTooltip name="КодРасширеннаяПодсказка" id="3"/>
+		</InputField>
+		<InputField name="Наименование" id="5">
+			<DataPath>Объект.Description</DataPath>
+			<EditMode>EnterOnInput</EditMode>
+			<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+			<ContextMenu name="НаименованиеКонтекстноеМеню" id="6"/>
+			<ExtendedTooltip name="НаименованиеРасширеннаяПодсказка" id="7"/>
+		</InputField>
+		<UsualGroup name="Группа4" id="112">
+			<ShowTitle>false</ShowTitle>
+			<ExtendedTooltip name="Группа4РасширеннаяПодсказка" id="113"/>
+			<ChildItems>
+				<InputField name="Сотрудник" id="59">
+					<DataPath>Объект.Сотрудник</DataPath>
+					<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+					<ContextMenu name="СотрудникКонтекстноеМеню" id="60"/>
+					<ExtendedTooltip name="СотрудникРасширеннаяПодсказка" id="61"/>
+					<Events>
+						<Event name="OnChange">СотрудникПриИзменении</Event>
+					</Events>
+				</InputField>
+				<InputField name="Логин" id="9">
+					<DataPath>Объект.Логин</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+					<ContextMenu name="ЛогинКонтекстноеМеню" id="10"/>
+					<ExtendedTooltip name="ЛогинРасширеннаяПодсказка" id="11"/>
+				</InputField>
+			</ChildItems>
+		</UsualGroup>
+		<UsualGroup name="Группа1" id="51">
+			<ShowTitle>false</ShowTitle>
+			<ExtendedTooltip name="Группа1РасширеннаяПодсказка" id="52"/>
+			<ChildItems>
+				<InputField name="Пароль" id="13">
+					<DataPath>Объект.Пароль</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+					<ContextMenu name="ПарольКонтекстноеМеню" id="14"/>
+					<ExtendedTooltip name="ПарольРасширеннаяПодсказка" id="15"/>
+				</InputField>
+				<Button name="ФормаСгенерироватьНовыйПароль1" id="110">
+					<Type>UsualButton</Type>
+					<CommandName>Form.Command.СгенерироватьНовыйПароль</CommandName>
+					<Font ref="style:NormalTextFont" bold="true" italic="false" underline="true" strikeout="false" kind="StyleItem" scale="100"/>
+					<Shape>Oval</Shape>
+					<ExtendedTooltip name="ФормаСгенерироватьНовыйПароль1РасширеннаяПодсказка" id="111"/>
+				</Button>
+				<InputField name="РольПользователя" id="17">
+					<DataPath>Объект.РольПользователя</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+					<ContextMenu name="РольПользователяКонтекстноеМеню" id="18"/>
+					<ExtendedTooltip name="РольПользователяРасширеннаяПодсказка" id="19"/>
+				</InputField>
+			</ChildItems>
+		</UsualGroup>
+		<CheckBoxField name="Активен" id="21">
+			<DataPath>Объект.Активен</DataPath>
+			<EditMode>EnterOnInput</EditMode>
+			<ContextMenu name="АктивенКонтекстноеМеню" id="22"/>
+			<ExtendedTooltip name="АктивенРасширеннаяПодсказка" id="23"/>
+		</CheckBoxField>
+		<UsualGroup name="Группа2" id="53">
+			<ShowTitle>false</ShowTitle>
+			<ExtendedTooltip name="Группа2РасширеннаяПодсказка" id="54"/>
+			<ChildItems>
+				<InputField name="ФИО" id="25">
+					<DataPath>Объект.ФИО</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+					<ContextMenu name="ФИОКонтекстноеМеню" id="26"/>
+					<ExtendedTooltip name="ФИОРасширеннаяПодсказка" id="27"/>
+				</InputField>
+				<InputField name="Должность" id="29">
+					<DataPath>Объект.Должность</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+					<ContextMenu name="ДолжностьКонтекстноеМеню" id="30"/>
+					<ExtendedTooltip name="ДолжностьРасширеннаяПодсказка" id="31"/>
+				</InputField>
+				<InputField name="ДатаСоздания" id="33">
+					<DataPath>Объект.ДатаСоздания</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+					<ContextMenu name="ДатаСозданияКонтекстноеМеню" id="34"/>
+					<ExtendedTooltip name="ДатаСозданияРасширеннаяПодсказка" id="35"/>
+				</InputField>
+				<InputField name="Email" id="55">
+					<DataPath>Объект.Email</DataPath>
+					<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+					<ContextMenu name="EmailКонтекстноеМеню" id="56"/>
+					<ExtendedTooltip name="EmailРасширеннаяПодсказка" id="57"/>
+				</InputField>
+			</ChildItems>
+		</UsualGroup>
+		<InputField name="ПоследнийВход" id="37">
+			<DataPath>Объект.ПоследнийВход</DataPath>
+			<EditMode>EnterOnInput</EditMode>
+			<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+			<ContextMenu name="ПоследнийВходКонтекстноеМеню" id="38"/>
+			<ExtendedTooltip name="ПоследнийВходРасширеннаяПодсказка" id="39"/>
+		</InputField>
+		<UsualGroup name="Группа3" id="79">
+			<ShowTitle>false</ShowTitle>
+			<ExtendedTooltip name="Группа3РасширеннаяПодсказка" id="80"/>
+			<ChildItems>
+				<CheckBoxField name="ПользовательИБСоздан" id="81">
+					<DataPath>Объект.ПользовательИБСоздан</DataPath>
+					<ContextMenu name="ПользовательИБСозданКонтекстноеМеню" id="82"/>
+					<ExtendedTooltip name="ПользовательИБСозданРасширеннаяПодсказка" id="83"/>
+				</CheckBoxField>
+				<InputField name="ИмяПользователяИБ" id="85">
+					<DataPath>Объект.ИмяПользователяИБ</DataPath>
+					<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+					<ContextMenu name="ИмяПользователяИБКонтекстноеМеню" id="86"/>
+					<ExtendedTooltip name="ИмяПользователяИБРасширеннаяПодсказка" id="87"/>
+				</InputField>
+				<InputField name="ДатаСозданияИБ" id="89">
+					<DataPath>Объект.ДатаСозданияИБ</DataPath>
+					<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+					<ContextMenu name="ДатаСозданияИБКонтекстноеМеню" id="90"/>
+					<ExtendedTooltip name="ДатаСозданияИБРасширеннаяПодсказка" id="91"/>
+				</InputField>
+			</ChildItems>
+		</UsualGroup>
+	</ChildItems>
+	<Attributes>
+		<Attribute name="Объект" id="1">
+			<Type>
+				<v8:Type>cfg:CatalogObject.ПользователиСистемы</v8:Type>
+			</Type>
+			<MainAttribute>true</MainAttribute>
+			<SavedData>true</SavedData>
+		</Attribute>
+	</Attributes>
+	<Commands>
+		<Command name="СгенерироватьНовыйПароль" id="1">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Сгенерировать новый пароль</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Сгенерировать новый пароль</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>СгенерироватьНовыйПароль</Action>
+		</Command>
+		<Command name="ОтправитьДанныеДляВхода" id="2">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Отправить данные для входа</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Отправить данные для входа</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>ОтправитьДанныеДляВхода</Action>
+		</Command>
+		<Command name="СоздатьПользователяИБ" id="3">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Создать пользователя ИБ</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Создать пользователя ИБ</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>СоздатьПользователяИБ</Action>
+		</Command>
+		<Command name="УдалитьПользователяИБ" id="4">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Удалить пользователя ИБ</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Удалить пользователя ИБ</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>УдалитьПользователяИБ</Action>
+		</Command>
+	</Commands>
+</Form>

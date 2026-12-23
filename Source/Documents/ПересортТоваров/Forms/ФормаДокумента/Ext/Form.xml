@@ -1,0 +1,333 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:pal="http://v8.1c.ru/8.1/data/ui/colors/palette" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.21">
+	<WindowOpeningMode>DontBlock</WindowOpeningMode>
+	<Group>Vertical</Group>
+	<AutoTime>CurrentOrLast</AutoTime>
+	<UsePostingMode>Auto</UsePostingMode>
+	<RepostOnWrite>true</RepostOnWrite>
+	<AutoCommandBar name="ФормаКоманднаяПанель" id="-1"/>
+	<Events>
+		<Event name="OnOpen">ПриОткрытии</Event>
+	</Events>
+	<ChildItems>
+		<InputField name="Номер" id="1">
+			<DataPath>Объект.Number</DataPath>
+			<EditMode>EnterOnInput</EditMode>
+			<AutoEditMode>true</AutoEditMode>
+			<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+			<ContextMenu name="НомерКонтекстноеМеню" id="2"/>
+			<ExtendedTooltip name="НомерРасширеннаяПодсказка" id="3"/>
+		</InputField>
+		<InputField name="Дата" id="4">
+			<DataPath>Объект.Date</DataPath>
+			<EditMode>EnterOnInput</EditMode>
+			<AutoEditMode>true</AutoEditMode>
+			<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+			<ContextMenu name="ДатаКонтекстноеМеню" id="5"/>
+			<ExtendedTooltip name="ДатаРасширеннаяПодсказка" id="6"/>
+		</InputField>
+		<Pages name="Группа1" id="79">
+			<ExtendedTooltip name="Группа1РасширеннаяПодсказка" id="80"/>
+			<ChildItems>
+				<Page name="ОсновнаяИнформация" id="81">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Основная информация</v8:content>
+						</v8:item>
+					</Title>
+					<ToolTip>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Основная информация</v8:content>
+						</v8:item>
+					</ToolTip>
+					<ExtendedTooltip name="ОсновнаяИнформацияРасширеннаяПодсказка" id="82"/>
+					<ChildItems>
+						<UsualGroup name="ОсновнаяИнформация1" id="40">
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Основная информация1</v8:content>
+								</v8:item>
+							</Title>
+							<ToolTip>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Основная информация1</v8:content>
+								</v8:item>
+							</ToolTip>
+							<Group>HorizontalIfPossible</Group>
+							<Representation>WeakSeparation</Representation>
+							<ShowTitle>false</ShowTitle>
+							<ExtendedTooltip name="ОсновнаяИнформация1РасширеннаяПодсказка" id="41"/>
+							<ChildItems>
+								<InputField name="Склад" id="7">
+									<DataPath>Объект.Склад</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<AutoEditMode>true</AutoEditMode>
+									<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+									<ContextMenu name="СкладКонтекстноеМеню" id="8"/>
+									<ExtendedTooltip name="СкладРасширеннаяПодсказка" id="9"/>
+									<Events>
+										<Event name="OnChange">СкладПриИзменении</Event>
+									</Events>
+								</InputField>
+								<InputField name="ОтветственныйСотрудник" id="10">
+									<DataPath>Объект.ОтветственныйСотрудник</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<AutoEditMode>true</AutoEditMode>
+									<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+									<ContextMenu name="ОтветственныйСотрудникКонтекстноеМеню" id="11"/>
+									<ExtendedTooltip name="ОтветственныйСотрудникРасширеннаяПодсказка" id="12"/>
+								</InputField>
+								<InputField name="ВидПересорта" id="13">
+									<DataPath>Объект.ВидПересорта</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<AutoEditMode>true</AutoEditMode>
+									<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+									<ContextMenu name="ВидПересортаКонтекстноеМеню" id="14"/>
+									<ExtendedTooltip name="ВидПересортаРасширеннаяПодсказка" id="15"/>
+								</InputField>
+							</ChildItems>
+						</UsualGroup>
+						<LabelField name="Реквизит1" id="104">
+							<DataPath>Объект.Реквизит1</DataPath>
+							<TitleLocation>None</TitleLocation>
+							<Width>80</Width>
+							<Height>8</Height>
+							<ContextMenu name="Реквизит1КонтекстноеМеню" id="105"/>
+							<ExtendedTooltip name="Реквизит1РасширеннаяПодсказка" id="106"/>
+						</LabelField>
+					</ChildItems>
+				</Page>
+				<Page name="СтарыйТовар" id="83">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Старый товар</v8:content>
+						</v8:item>
+					</Title>
+					<ToolTip>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Старый товар</v8:content>
+						</v8:item>
+					</ToolTip>
+					<ExtendedTooltip name="СтарыйТоварРасширеннаяПодсказка" id="84"/>
+					<ChildItems>
+						<UsualGroup name="СтарыйТовар1" id="42">
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Старый товар (нехватка)</v8:content>
+								</v8:item>
+							</Title>
+							<ToolTip>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Старый товар1</v8:content>
+								</v8:item>
+							</ToolTip>
+							<Group>HorizontalIfPossible</Group>
+							<Representation>WeakSeparation</Representation>
+							<ShowTitle>true</ShowTitle>
+							<ExtendedTooltip name="СтарыйТовар1РасширеннаяПодсказка" id="43"/>
+							<ChildItems>
+								<InputField name="СтараяНоменклатура" id="16">
+									<DataPath>Объект.СтараяНоменклатура</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<AutoEditMode>true</AutoEditMode>
+									<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+									<ContextMenu name="СтараяНоменклатураКонтекстноеМеню" id="17"/>
+									<ExtendedTooltip name="СтараяНоменклатураРасширеннаяПодсказка" id="18"/>
+									<Events>
+										<Event name="OnChange">СтараяНоменклатураПриИзменении</Event>
+									</Events>
+								</InputField>
+								<InputField name="АртикулСтаройНоменклатуры" id="34">
+									<DataPath>Объект.АртикулСтаройНоменклатуры</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<AutoEditMode>true</AutoEditMode>
+									<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+									<ContextMenu name="АртикулСтаройНоменклатурыКонтекстноеМеню" id="35"/>
+									<ExtendedTooltip name="АртикулСтаройНоменклатурыРасширеннаяПодсказка" id="36"/>
+								</InputField>
+							</ChildItems>
+						</UsualGroup>
+						<UsualGroup name="СтарыйТовар2" id="44">
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Старый товар2</v8:content>
+								</v8:item>
+							</Title>
+							<ToolTip>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Старый товар2</v8:content>
+								</v8:item>
+							</ToolTip>
+							<Group>HorizontalIfPossible</Group>
+							<Representation>WeakSeparation</Representation>
+							<ShowTitle>false</ShowTitle>
+							<ExtendedTooltip name="СтарыйТовар2РасширеннаяПодсказка" id="45"/>
+							<ChildItems>
+								<InputField name="КоличествоНаСкладеСтараяНоменклатура" id="28">
+									<DataPath>Объект.КоличествоНаСкладеСтараяНоменклатура</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<AutoEditMode>true</AutoEditMode>
+									<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+									<ContextMenu name="КоличествоНаСкладеСтараяНоменклатураКонтекстноеМеню" id="29"/>
+									<ExtendedTooltip name="КоличествоНаСкладеСтараяНоменклатураРасширеннаяПодсказка" id="30"/>
+								</InputField>
+								<InputField name="КоличествоСтарое" id="19">
+									<DataPath>Объект.КоличествоСтарое</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<AutoEditMode>true</AutoEditMode>
+									<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+									<ContextMenu name="КоличествоСтароеКонтекстноеМеню" id="20"/>
+									<ExtendedTooltip name="КоличествоСтароеРасширеннаяПодсказка" id="21"/>
+									<Events>
+										<Event name="OnChange">КоличествоСтароеПриИзменении</Event>
+									</Events>
+								</InputField>
+								<InputField name="РазницаСтарое" id="56">
+									<DataPath>Объект.РазницаСтарое</DataPath>
+									<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+									<ContextMenu name="РазницаСтароеКонтекстноеМеню" id="57"/>
+									<ExtendedTooltip name="РазницаСтароеРасширеннаяПодсказка" id="58"/>
+								</InputField>
+							</ChildItems>
+						</UsualGroup>
+						<InputField name="ЕдиницаИзмеренияСтаройНоменклатуры" id="50">
+							<DataPath>Объект.ЕдиницаИзмеренияСтаройНоменклатуры</DataPath>
+							<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+							<ContextMenu name="ЕдиницаИзмеренияСтаройНоменклатурыКонтекстноеМеню" id="51"/>
+							<ExtendedTooltip name="ЕдиницаИзмеренияСтаройНоменклатурыРасширеннаяПодсказка" id="52"/>
+						</InputField>
+					</ChildItems>
+				</Page>
+				<Page name="НовыйТовар" id="85">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Новый товар</v8:content>
+						</v8:item>
+					</Title>
+					<ToolTip>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Новый товар</v8:content>
+						</v8:item>
+					</ToolTip>
+					<ExtendedTooltip name="НовыйТоварРасширеннаяПодсказка" id="86"/>
+					<ChildItems>
+						<UsualGroup name="НовыйТовар1" id="46">
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Новый товар (излишек)</v8:content>
+								</v8:item>
+							</Title>
+							<ToolTip>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Новый товар1</v8:content>
+								</v8:item>
+							</ToolTip>
+							<Group>HorizontalIfPossible</Group>
+							<Representation>WeakSeparation</Representation>
+							<ShowTitle>true</ShowTitle>
+							<ExtendedTooltip name="НовыйТовар1РасширеннаяПодсказка" id="47"/>
+							<ChildItems>
+								<InputField name="НоваяНоменклатура" id="22">
+									<DataPath>Объект.НоваяНоменклатура</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<AutoEditMode>true</AutoEditMode>
+									<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+									<ContextMenu name="НоваяНоменклатураКонтекстноеМеню" id="23"/>
+									<ExtendedTooltip name="НоваяНоменклатураРасширеннаяПодсказка" id="24"/>
+									<Events>
+										<Event name="OnChange">НоваяНоменклатураПриИзменении</Event>
+									</Events>
+								</InputField>
+								<InputField name="АртикулНовойНоменклатуры" id="37">
+									<DataPath>Объект.АртикулНовойНоменклатуры</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<AutoEditMode>true</AutoEditMode>
+									<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+									<ContextMenu name="АртикулНовойНоменклатурыКонтекстноеМеню" id="38"/>
+									<ExtendedTooltip name="АртикулНовойНоменклатурыРасширеннаяПодсказка" id="39"/>
+								</InputField>
+							</ChildItems>
+						</UsualGroup>
+						<UsualGroup name="НовыйТовар2" id="48">
+							<Title>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Новый товар2</v8:content>
+								</v8:item>
+							</Title>
+							<ToolTip>
+								<v8:item>
+									<v8:lang>ru</v8:lang>
+									<v8:content>Новый товар2</v8:content>
+								</v8:item>
+							</ToolTip>
+							<Group>HorizontalIfPossible</Group>
+							<Representation>WeakSeparation</Representation>
+							<ShowTitle>false</ShowTitle>
+							<ExtendedTooltip name="НовыйТовар2РасширеннаяПодсказка" id="49"/>
+							<ChildItems>
+								<InputField name="КоличетсвоНаСкладеНоваяНоменклатура" id="31">
+									<DataPath>Объект.КоличествоНаСкладеНоваяНоменклатура</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<AutoEditMode>true</AutoEditMode>
+									<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+									<ContextMenu name="КоличетсвоНаСкладеНоваяНоменклатураКонтекстноеМеню" id="32"/>
+									<ExtendedTooltip name="КоличетсвоНаСкладеНоваяНоменклатураРасширеннаяПодсказка" id="33"/>
+								</InputField>
+								<InputField name="КоличествоНовое" id="25">
+									<DataPath>Объект.КоличествоНовое</DataPath>
+									<EditMode>EnterOnInput</EditMode>
+									<AutoEditMode>true</AutoEditMode>
+									<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+									<ContextMenu name="КоличествоНовоеКонтекстноеМеню" id="26"/>
+									<ExtendedTooltip name="КоличествоНовоеРасширеннаяПодсказка" id="27"/>
+									<Events>
+										<Event name="OnChange">КоличествоНовоеПриИзменении</Event>
+									</Events>
+								</InputField>
+								<InputField name="РазницаНовое" id="59">
+									<DataPath>Объект.РазницаНовое</DataPath>
+									<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+									<ContextMenu name="РазницаНовоеКонтекстноеМеню" id="60"/>
+									<ExtendedTooltip name="РазницаНовоеРасширеннаяПодсказка" id="61"/>
+								</InputField>
+							</ChildItems>
+						</UsualGroup>
+						<InputField name="ЕдиницаИзмеренияНовойНоменклатуры" id="53">
+							<DataPath>Объект.ЕдиницаИзмеренияНовойНоменклатуры</DataPath>
+							<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+							<ContextMenu name="ЕдиницаИзмеренияНовойНоменклатурыКонтекстноеМеню" id="54"/>
+							<ExtendedTooltip name="ЕдиницаИзмеренияНовойНоменклатурыРасширеннаяПодсказка" id="55"/>
+						</InputField>
+					</ChildItems>
+				</Page>
+			</ChildItems>
+		</Pages>
+	</ChildItems>
+	<Attributes>
+		<Attribute name="Объект" id="1">
+			<Type>
+				<v8:Type>cfg:DocumentObject.ПересортТоваров</v8:Type>
+			</Type>
+			<MainAttribute>true</MainAttribute>
+			<SavedData>true</SavedData>
+			<UseAlways>
+				<Field>Объект.RegisterRecords</Field>
+			</UseAlways>
+		</Attribute>
+	</Attributes>
+</Form>

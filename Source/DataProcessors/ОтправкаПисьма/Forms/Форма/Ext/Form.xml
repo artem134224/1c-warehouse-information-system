@@ -1,0 +1,174 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:pal="http://v8.1c.ru/8.1/data/ui/colors/palette" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.21">
+	<AutoCommandBar name="ФормаКоманднаяПанель" id="-1"/>
+	<Events>
+		<Event name="OnCreateAtServer">ПриСозданииНаСервере</Event>
+	</Events>
+	<ChildItems>
+		<InputField name="Email" id="1">
+			<DataPath>Объект.Email</DataPath>
+			<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+			<ContextMenu name="EmailКонтекстноеМеню" id="2"/>
+			<ExtendedTooltip name="EmailРасширеннаяПодсказка" id="3"/>
+		</InputField>
+		<InputField name="Тема" id="5">
+			<DataPath>Объект.Тема</DataPath>
+			<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+			<ContextMenu name="ТемаКонтекстноеМеню" id="6"/>
+			<ExtendedTooltip name="ТемаРасширеннаяПодсказка" id="7"/>
+		</InputField>
+		<InputField name="Текст" id="26">
+			<DataPath>Объект.Текст</DataPath>
+			<AutoMaxWidth>false</AutoMaxWidth>
+			<MaxWidth>100</MaxWidth>
+			<AutoMaxHeight>false</AutoMaxHeight>
+			<MaxHeight>10</MaxHeight>
+			<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+			<ContextMenu name="ТекстКонтекстноеМеню" id="27"/>
+			<ExtendedTooltip name="ТекстРасширеннаяПодсказка" id="28"/>
+		</InputField>
+		<UsualGroup name="Группа1" id="88">
+			<ShowTitle>false</ShowTitle>
+			<ExtendedTooltip name="Группа1РасширеннаяПодсказка" id="89"/>
+			<ChildItems>
+				<Button name="ДобавитьФайл" id="84">
+					<Type>UsualButton</Type>
+					<CommandName>Form.Command.ДобавитьФайл</CommandName>
+					<Shape>Oval</Shape>
+					<ExtendedTooltip name="ДобавитьФайлРасширеннаяПодсказка" id="85"/>
+				</Button>
+				<Button name="УдалитьФайл" id="86">
+					<Type>UsualButton</Type>
+					<CommandName>Form.Command.УдалитьФайл</CommandName>
+					<Shape>Oval</Shape>
+					<ExtendedTooltip name="УдалитьФайлРасширеннаяПодсказка" id="87"/>
+				</Button>
+			</ChildItems>
+		</UsualGroup>
+		<Table name="Вложения" id="51">
+			<Width>100</Width>
+			<AutoMaxWidth>false</AutoMaxWidth>
+			<MaxWidth>50</MaxWidth>
+			<HeightControlVariant>UseContentHeight</HeightControlVariant>
+			<AutoInsertNewRow>true</AutoInsertNewRow>
+			<EnableStartDrag>true</EnableStartDrag>
+			<EnableDrag>true</EnableDrag>
+			<DataPath>Объект.Вложения</DataPath>
+			<ShowCommandBar>auto</ShowCommandBar>
+			<RowFilter xsi:nil="true"/>
+			<ContextMenu name="ВложенияКонтекстноеМеню" id="52"/>
+			<AutoCommandBar name="ВложенияКоманднаяПанель" id="53" DisplayImportance="VeryLow"/>
+			<ExtendedTooltip name="ВложенияРасширеннаяПодсказка" id="54"/>
+			<SearchStringAddition name="ВложенияСтрокаПоиска" id="55">
+				<AdditionSource>
+					<Item>Вложения</Item>
+					<Type>SearchStringRepresentation</Type>
+				</AdditionSource>
+				<ContextMenu name="ВложенияСтрокаПоискаКонтекстноеМеню" id="56"/>
+				<ExtendedTooltip name="ВложенияСтрокаПоискаРасширеннаяПодсказка" id="57"/>
+			</SearchStringAddition>
+			<ViewStatusAddition name="ВложенияСостояниеПросмотра" id="58">
+				<Enabled>false</Enabled>
+				<AdditionSource>
+					<Item>Вложения</Item>
+					<Type>ViewStatusRepresentation</Type>
+				</AdditionSource>
+				<ContextMenu name="ВложенияСостояниеПросмотраКонтекстноеМеню" id="59"/>
+				<ExtendedTooltip name="ВложенияСостояниеПросмотраРасширеннаяПодсказка" id="60"/>
+			</ViewStatusAddition>
+			<SearchControlAddition name="ВложенияУправлениеПоиском" id="61">
+				<AdditionSource>
+					<Item>Вложения</Item>
+					<Type>SearchControl</Type>
+				</AdditionSource>
+				<ContextMenu name="ВложенияУправлениеПоискомКонтекстноеМеню" id="62"/>
+				<ExtendedTooltip name="ВложенияУправлениеПоискомРасширеннаяПодсказка" id="63"/>
+			</SearchControlAddition>
+			<ChildItems>
+				<LabelField name="ВложенияНомерСтроки" id="72">
+					<DataPath>Объект.Вложения.LineNumber</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<AutoEditMode>true</AutoEditMode>
+					<ContextMenu name="ВложенияНомерСтрокиКонтекстноеМеню" id="73"/>
+					<ExtendedTooltip name="ВложенияНомерСтрокиРасширеннаяПодсказка" id="74"/>
+				</LabelField>
+				<InputField name="ВложенияИмяФайла" id="80">
+					<DataPath>Объект.Вложения.ИмяФайла</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+					<ContextMenu name="ВложенияИмяФайлаКонтекстноеМеню" id="81"/>
+					<ExtendedTooltip name="ВложенияИмяФайлаРасширеннаяПодсказка" id="82"/>
+				</InputField>
+				<InputField name="ВложенияПутьКФайлу" id="76">
+					<DataPath>Объект.Вложения.ПутьКФайлу</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+					<ContextMenu name="ВложенияПутьКФайлуКонтекстноеМеню" id="77"/>
+					<ExtendedTooltip name="ВложенияПутьКФайлуРасширеннаяПодсказка" id="78"/>
+				</InputField>
+			</ChildItems>
+		</Table>
+		<Button name="Отправить" id="13">
+			<Type>UsualButton</Type>
+			<CommandName>Form.Command.Отправить</CommandName>
+			<BackColor>#00FFFF</BackColor>
+			<Shape>Oval</Shape>
+			<ExtendedTooltip name="ОтправитьРасширеннаяПодсказка" id="14"/>
+		</Button>
+	</ChildItems>
+	<Attributes>
+		<Attribute name="Объект" id="1">
+			<Type>
+				<v8:Type>cfg:DataProcessorObject.ОтправкаПисьма</v8:Type>
+			</Type>
+			<MainAttribute>true</MainAttribute>
+		</Attribute>
+	</Attributes>
+	<Commands>
+		<Command name="Отправить" id="1">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Отправить</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Отправить</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>Отправить</Action>
+		</Command>
+		<Command name="ДобавитьФайл" id="2">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Добавить файл</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Добавить файл</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>ДобавитьФайл</Action>
+		</Command>
+		<Command name="УдалитьФайл" id="3">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Удалить файл</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Удалить файл</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>УдалитьФайл</Action>
+		</Command>
+	</Commands>
+</Form>

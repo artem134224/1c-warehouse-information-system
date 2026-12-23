@@ -1,0 +1,84 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:pal="http://v8.1c.ru/8.1/data/ui/colors/palette" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.21">
+	<AutoCommandBar name="ФормаКоманднаяПанель" id="-1"/>
+	<Events>
+		<Event name="OnCreateAtServer">ПриСозданииНаСервере</Event>
+	</Events>
+	<ChildItems>
+		<LabelField name="Реквизит1" id="19">
+			<DataPath>Реквизит1</DataPath>
+			<TitleLocation>None</TitleLocation>
+			<ContextMenu name="Реквизит1КонтекстноеМеню" id="20"/>
+			<ExtendedTooltip name="Реквизит1РасширеннаяПодсказка" id="21"/>
+		</LabelField>
+		<InputField name="Номенклатура" id="1">
+			<DataPath>Объект.Номенклатура</DataPath>
+			<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+			<ContextMenu name="НоменклатураКонтекстноеМеню" id="2"/>
+			<ExtendedTooltip name="НоменклатураРасширеннаяПодсказка" id="3"/>
+		</InputField>
+		<InputField name="СгенерированныйШтрихкод" id="5">
+			<DataPath>Объект.Штрихкод</DataPath>
+			<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+			<ContextMenu name="СгенерированныйШтрихкодКонтекстноеМеню" id="6"/>
+			<ExtendedTooltip name="СгенерированныйШтрихкодРасширеннаяПодсказка" id="7"/>
+		</InputField>
+		<InputField name="HTMLШтрихкода" id="15">
+			<DataPath>1/0:08d8eed8-ab0f-47fc-a7bd-ccda3318be4c</DataPath>
+			<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+			<ContextMenu name="HTMLШтрихкодаКонтекстноеМеню" id="16"/>
+			<ExtendedTooltip name="HTMLШтрихкодаРасширеннаяПодсказка" id="17"/>
+		</InputField>
+		<PictureField name="КартинкаШтрихкода" id="11">
+			<DataPath>1/0:281a4dde-444e-48ec-b090-6cbd185603eb</DataPath>
+			<ContextMenu name="КартинкаШтрихкодаКонтекстноеМеню" id="12"/>
+			<ExtendedTooltip name="КартинкаШтрихкодаРасширеннаяПодсказка" id="13"/>
+		</PictureField>
+		<InputField name="АртикулПроизводителя" id="23">
+			<DataPath>Объект.АртикулПроизводителя</DataPath>
+			<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+			<ContextMenu name="АртикулПроизводителяКонтекстноеМеню" id="24"/>
+			<ExtendedTooltip name="АртикулПроизводителяРасширеннаяПодсказка" id="25"/>
+		</InputField>
+		<Button name="Сгенерировать" id="9">
+			<Type>UsualButton</Type>
+			<CommandName>Form.Command.Сгенерировать</CommandName>
+			<Shape>Oval</Shape>
+			<ExtendedTooltip name="СгенерироватьРасширеннаяПодсказка" id="10"/>
+		</Button>
+	</ChildItems>
+	<Attributes>
+		<Attribute name="Объект" id="1">
+			<Type>
+				<v8:Type>cfg:DataProcessorObject.ГенерацияШтрихкода</v8:Type>
+			</Type>
+			<MainAttribute>true</MainAttribute>
+		</Attribute>
+		<Attribute name="Реквизит1" id="2">
+			<Type>
+				<v8:Type>xs:string</v8:Type>
+				<v8:StringQualifiers>
+					<v8:Length>0</v8:Length>
+					<v8:AllowedLength>Variable</v8:AllowedLength>
+				</v8:StringQualifiers>
+			</Type>
+		</Attribute>
+	</Attributes>
+	<Commands>
+		<Command name="Сгенерировать" id="1">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Сгенерировать</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Сгенерировать</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>Сгенерировать</Action>
+		</Command>
+	</Commands>
+</Form>

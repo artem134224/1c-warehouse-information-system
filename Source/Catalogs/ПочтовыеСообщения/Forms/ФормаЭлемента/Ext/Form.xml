@@ -1,0 +1,255 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:pal="http://v8.1c.ru/8.1/data/ui/colors/palette" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.21">
+	<WindowOpeningMode>LockOwner</WindowOpeningMode>
+	<UseForFoldersAndItems>Items</UseForFoldersAndItems>
+	<AutoCommandBar name="ФормаКоманднаяПанель" id="-1">
+		<ChildItems>
+			<Button name="ФормаОтветитьНаПисьмо" id="111">
+				<Type>CommandBarButton</Type>
+				<CommandName>Form.Command.ОтветитьНаПисьмо</CommandName>
+				<ExtendedTooltip name="ФормаОтветитьНаПисьмоРасширеннаяПодсказка" id="112"/>
+			</Button>
+			<Button name="ФормаОтправитьПисьмо" id="113">
+				<Type>CommandBarButton</Type>
+				<CommandName>Form.Command.ОтправитьПисьмо</CommandName>
+				<ExtendedTooltip name="ФормаОтправитьПисьмоРасширеннаяПодсказка" id="114"/>
+			</Button>
+			<Button name="ФормаПометитьКакНовое" id="115">
+				<Type>CommandBarButton</Type>
+				<CommandName>Form.Command.ПометитьКакНовое</CommandName>
+				<ExtendedTooltip name="ФормаПометитьКакНовоеРасширеннаяПодсказка" id="116"/>
+			</Button>
+			<Button name="ФормаПометитьКакПрочитанное" id="117">
+				<Type>CommandBarButton</Type>
+				<CommandName>Form.Command.ПометитьКакПрочитанное</CommandName>
+				<ExtendedTooltip name="ФормаПометитьКакПрочитанноеРасширеннаяПодсказка" id="118"/>
+			</Button>
+		</ChildItems>
+	</AutoCommandBar>
+	<Events>
+		<Event name="OnOpen">ПриОткрытии</Event>
+		<Event name="OnCreateAtServer">ПриСозданииНаСервере</Event>
+	</Events>
+	<ChildItems>
+		<InputField name="Код" id="1">
+			<DataPath>Объект.Code</DataPath>
+			<EditMode>EnterOnInput</EditMode>
+			<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+			<ContextMenu name="КодКонтекстноеМеню" id="2"/>
+			<ExtendedTooltip name="КодРасширеннаяПодсказка" id="3"/>
+		</InputField>
+		<InputField name="Наименование" id="5">
+			<DataPath>Объект.Description</DataPath>
+			<EditMode>EnterOnInput</EditMode>
+			<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+			<ContextMenu name="НаименованиеКонтекстноеМеню" id="6"/>
+			<ExtendedTooltip name="НаименованиеРасширеннаяПодсказка" id="7"/>
+		</InputField>
+		<InputField name="ДатаПисьма" id="9">
+			<DataPath>Объект.ДатаПисьма</DataPath>
+			<EditMode>EnterOnInput</EditMode>
+			<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+			<ContextMenu name="ДатаПисьмаКонтекстноеМеню" id="10"/>
+			<ExtendedTooltip name="ДатаПисьмаРасширеннаяПодсказка" id="11"/>
+		</InputField>
+		<InputField name="ТемаПисьма" id="13">
+			<DataPath>Объект.ТемаПисьма</DataPath>
+			<EditMode>EnterOnInput</EditMode>
+			<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+			<ContextMenu name="ТемаПисьмаКонтекстноеМеню" id="14"/>
+			<ExtendedTooltip name="ТемаПисьмаРасширеннаяПодсказка" id="15"/>
+		</InputField>
+		<InputField name="Отправитель" id="17">
+			<DataPath>Объект.Отправитель</DataPath>
+			<EditMode>EnterOnInput</EditMode>
+			<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+			<ContextMenu name="ОтправительКонтекстноеМеню" id="18"/>
+			<ExtendedTooltip name="ОтправительРасширеннаяПодсказка" id="19"/>
+		</InputField>
+		<InputField name="Получатель" id="21">
+			<DataPath>Объект.Получатель</DataPath>
+			<EditMode>EnterOnInput</EditMode>
+			<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+			<ContextMenu name="ПолучательКонтекстноеМеню" id="22"/>
+			<ExtendedTooltip name="ПолучательРасширеннаяПодсказка" id="23"/>
+		</InputField>
+		<InputField name="Копия" id="25">
+			<DataPath>Объект.Копия</DataPath>
+			<EditMode>EnterOnInput</EditMode>
+			<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+			<ContextMenu name="КопияКонтекстноеМеню" id="26"/>
+			<ExtendedTooltip name="КопияРасширеннаяПодсказка" id="27"/>
+		</InputField>
+		<InputField name="ТекстПисьма" id="29">
+			<DataPath>Объект.ТекстПисьма</DataPath>
+			<EditMode>EnterOnInput</EditMode>
+			<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+			<ContextMenu name="ТекстПисьмаКонтекстноеМеню" id="30"/>
+			<ExtendedTooltip name="ТекстПисьмаРасширеннаяПодсказка" id="31"/>
+		</InputField>
+		<InputField name="ТипПисьма" id="33">
+			<DataPath>Объект.ТипПисьма</DataPath>
+			<EditMode>EnterOnInput</EditMode>
+			<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+			<ContextMenu name="ТипПисьмаКонтекстноеМеню" id="34"/>
+			<ExtendedTooltip name="ТипПисьмаРасширеннаяПодсказка" id="35"/>
+		</InputField>
+		<InputField name="СтатусПисьма" id="37">
+			<DataPath>Объект.СтатусПисьма</DataPath>
+			<EditMode>EnterOnInput</EditMode>
+			<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+			<ContextMenu name="СтатусПисьмаКонтекстноеМеню" id="38"/>
+			<ExtendedTooltip name="СтатусПисьмаРасширеннаяПодсказка" id="39"/>
+		</InputField>
+		<CheckBoxField name="Новое" id="41">
+			<DataPath>Объект.Новое</DataPath>
+			<EditMode>EnterOnInput</EditMode>
+			<ContextMenu name="НовоеКонтекстноеМеню" id="42"/>
+			<ExtendedTooltip name="НовоеРасширеннаяПодсказка" id="43"/>
+		</CheckBoxField>
+		<CheckBoxField name="Прочитано" id="45">
+			<DataPath>Объект.Прочитано</DataPath>
+			<EditMode>EnterOnInput</EditMode>
+			<ContextMenu name="ПрочитаноКонтекстноеМеню" id="46"/>
+			<ExtendedTooltip name="ПрочитаноРасширеннаяПодсказка" id="47"/>
+		</CheckBoxField>
+		<InputField name="ДатаПрочтения" id="49">
+			<DataPath>Объект.ДатаПрочтения</DataPath>
+			<EditMode>EnterOnInput</EditMode>
+			<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+			<ContextMenu name="ДатаПрочтенияКонтекстноеМеню" id="50"/>
+			<ExtendedTooltip name="ДатаПрочтенияРасширеннаяПодсказка" id="51"/>
+		</InputField>
+		<InputField name="ИдентификаторПисьма" id="53">
+			<DataPath>Объект.ИдентификаторПисьма</DataPath>
+			<EditMode>EnterOnInput</EditMode>
+			<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+			<ContextMenu name="ИдентификаторПисьмаКонтекстноеМеню" id="54"/>
+			<ExtendedTooltip name="ИдентификаторПисьмаРасширеннаяПодсказка" id="55"/>
+		</InputField>
+		<InputField name="ИДРодительскогоПисьма" id="57">
+			<DataPath>Объект.ИДРодительскогоПисьма</DataPath>
+			<EditMode>EnterOnInput</EditMode>
+			<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+			<ContextMenu name="ИДРодительскогоПисьмаКонтекстноеМеню" id="58"/>
+			<ExtendedTooltip name="ИДРодительскогоПисьмаРасширеннаяПодсказка" id="59"/>
+		</InputField>
+		<CheckBoxField name="ЕстьВложения" id="61">
+			<DataPath>Объект.ЕстьВложения</DataPath>
+			<EditMode>EnterOnInput</EditMode>
+			<ContextMenu name="ЕстьВложенияКонтекстноеМеню" id="62"/>
+			<ExtendedTooltip name="ЕстьВложенияРасширеннаяПодсказка" id="63"/>
+		</CheckBoxField>
+		<CheckBoxField name="Обработано" id="65">
+			<DataPath>Объект.Обработано</DataPath>
+			<EditMode>EnterOnInput</EditMode>
+			<ContextMenu name="ОбработаноКонтекстноеМеню" id="66"/>
+			<ExtendedTooltip name="ОбработаноРасширеннаяПодсказка" id="67"/>
+		</CheckBoxField>
+		<InputField name="ДатаЗагрузкиВ1С" id="69">
+			<DataPath>Объект.ДатаЗагрузкиВ1С</DataPath>
+			<EditMode>EnterOnInput</EditMode>
+			<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+			<ContextMenu name="ДатаЗагрузкиВ1СКонтекстноеМеню" id="70"/>
+			<ExtendedTooltip name="ДатаЗагрузкиВ1СРасширеннаяПодсказка" id="71"/>
+		</InputField>
+		<InputField name="ОшибкаЗагрузки" id="73">
+			<DataPath>Объект.ОшибкаЗагрузки</DataPath>
+			<EditMode>EnterOnInput</EditMode>
+			<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+			<ContextMenu name="ОшибкаЗагрузкиКонтекстноеМеню" id="74"/>
+			<ExtendedTooltip name="ОшибкаЗагрузкиРасширеннаяПодсказка" id="75"/>
+		</InputField>
+		<CheckBoxField name="ПометкаУдаленияНаПочте" id="77">
+			<DataPath>Объект.ПометкаУдаленияНаПочте</DataPath>
+			<EditMode>EnterOnInput</EditMode>
+			<ContextMenu name="ПометкаУдаленияНаПочтеКонтекстноеМеню" id="78"/>
+			<ExtendedTooltip name="ПометкаУдаленияНаПочтеРасширеннаяПодсказка" id="79"/>
+		</CheckBoxField>
+		<InputField name="МожноОтветить" id="81">
+			<DataPath>Объект.МожноОтветить</DataPath>
+			<EditMode>EnterOnInput</EditMode>
+			<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+			<ContextMenu name="МожноОтветитьКонтекстноеМеню" id="82"/>
+			<ExtendedTooltip name="МожноОтветитьРасширеннаяПодсказка" id="83"/>
+		</InputField>
+		<InputField name="АдресДляОтвета" id="85">
+			<DataPath>Объект.АдресДляОтвета</DataPath>
+			<EditMode>EnterOnInput</EditMode>
+			<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+			<ContextMenu name="АдресДляОтветаКонтекстноеМеню" id="86"/>
+			<ExtendedTooltip name="АдресДляОтветаРасширеннаяПодсказка" id="87"/>
+		</InputField>
+	</ChildItems>
+	<Attributes>
+		<Attribute name="Объект" id="1">
+			<Type>
+				<v8:Type>cfg:CatalogObject.ПочтовыеСообщения</v8:Type>
+			</Type>
+			<MainAttribute>true</MainAttribute>
+			<SavedData>true</SavedData>
+		</Attribute>
+	</Attributes>
+	<Commands>
+		<Command name="ОтправитьПисьмо" id="1">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Отправить письмо</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Отправить письмо</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>ОтправитьПисьмо</Action>
+		</Command>
+		<Command name="ОтветитьНаПисьмо" id="2">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Ответить на письмо</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Ответить на письмо</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>ОтветитьНаПисьмо</Action>
+		</Command>
+		<Command name="ПометитьКакПрочитанное" id="3">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Пометить как прочитанное</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Пометить как прочитанное</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>ПометитьКакПрочитанное</Action>
+		</Command>
+		<Command name="ПометитьКакНовое" id="4">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Пометить как новое</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Пометить как новое</v8:content>
+				</v8:item>
+			</ToolTip>
+			<Action>ПометитьКакНовое</Action>
+		</Command>
+	</Commands>
+</Form>
